@@ -15,8 +15,8 @@ A WhatsApp chatbot that gives grape farmers in Maharashtra advice in Marathi, Hi
 **[Delhivery Delay Intelligence](https://github.com/TheyCallMePBJ/iitr-aiml-capstone)** · Python, scikit-learn
 An end-to-end ML pipeline on synthetic parcel-delivery data: delivery-time regression (test R² 0.95), delay prediction with an alert threshold chosen for recall, and clustering of hubs. Every table and model can be regenerated from a clean clone.
 
-**[MAL Tracker for Paperback 0.8](https://github.com/TheyCallMePBJ/paperback-mal-tracker-0.8)** · TypeScript
-A fixed MyAnimeList tracker for the Paperback iOS manga reader. Logins expired after ~16 days because of an endless token-refresh loop, and MAL rejected chapter syncs. Both are fixed, along with several smaller bugs. GitHub Actions builds and publishes it, and people install it from the [project page](https://theycallmepbj.github.io/paperback-mal-tracker-0.8/).
+**[screentone](https://github.com/TheyCallMePBJ/screentoen)** · Rust, Tauri, Svelte
+A desktop manga and manhwa reader for Linux and Windows that runs existing Paperback 0.8 extensions unmodified. Each source runs in its own QuickJS context inside a Rust backend, with paged and long-strip readers, a library with update checks, and tracker sync. v0.1.0 ships signed installers and in-app updates.
 
 **[Vesper](https://github.com/TheyCallMePBJ/vesper)** · QML, Quickshell
 The desktop shell I use every day on Hyprland: a widget bar you arrange from a settings window, an app launcher with a built-in calculator and unit/currency conversion, a wallpaper picker, a control centre, network, Bluetooth and audio panels, its own notification daemon and on-screen displays. Settings reload live, with 8 built-in themes plus your own.
