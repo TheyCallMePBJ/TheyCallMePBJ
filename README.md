@@ -15,7 +15,7 @@ A WhatsApp chatbot that gives grape farmers in Maharashtra advice in Marathi, Hi
 **[Delhivery Delay Intelligence](https://github.com/TheyCallMePBJ/iitr-aiml-capstone)** · Python, scikit-learn
 An end-to-end ML pipeline on synthetic parcel-delivery data: delivery-time regression (test R² 0.95), delay prediction with an alert threshold chosen for recall, and clustering of hubs. Every table and model can be regenerated from a clean clone.
 
-**[screentone](https://github.com/TheyCallMePBJ/screentoen)** · Rust, Tauri, Svelte
+**[screentone](https://github.com/TheyCallMePBJ/screentone)** · Rust, Tauri, Svelte
 A desktop manga and manhwa reader for Linux and Windows that runs existing Paperback 0.8 extensions unmodified. Each source runs in its own QuickJS context inside a Rust backend, with paged and long-strip readers, a library with update checks, and tracker sync. v0.1.0 ships signed installers and in-app updates.
 
 **[Vesper](https://github.com/TheyCallMePBJ/vesper)** · QML, Quickshell
